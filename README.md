@@ -1,12 +1,14 @@
 # Roberto Bonilla Figueroa
 
-**Senior QA Engineer | ISTQB Certified**
+**Senior QA Automation Engineer | AI-Assisted Testing | Web, Mobile & API Automation | Accessibility Testing | ISTQB Certified**
 
 [LinkedIn](https://www.linkedin.com/in/robertobonillafigueroa/) · [roberto.p.bonilla@gmail.com](mailto:roberto.p.bonilla@gmail.com) · Costa Rica
 
 ---
 
 ## About Me
+
+Senior QA Automation Engineer specialized in **AI-assisted testing**, **web, mobile and API automation**, and **accessibility testing**. I build and maintain end-to-end automation frameworks (WebdriverIO, Playwright, Cypress, Pytest), use AI tools such as Claude Code, Cursor and Playwright MCP to generate, refactor and stabilize tests, and validate that products work for every user, including those relying on screen readers and keyboard navigation.
 
 ISTQB-Certified Senior QA Analyst with 10+ years of experience ensuring the quality, reliability, and compliance of software products, web platforms, mobile applications, creative assets, and accessibility standards. Proven success collaborating with Fortune 500 companies to deliver high-quality releases through manual and automated testing strategies.
 

@@ -18,17 +18,35 @@ Skilled in the full Software Development Life Cycle (SDLC), including the design
 
 | Area | Tools & Practices |
 |:--|:--|
-| **Test Automation** | Playwright, Cypress, Python (Pytest), Robot Framework |
-| **API & Performance** | Postman, JMeter, REST (GET, POST, PUT, DELETE) |
+| **Test Automation** | WebdriverIO, Playwright, Cypress, TypeScript, Mocha, Allure, Python (Pytest), Robot Framework |
+| **API & Performance** | REST (GET, POST, PUT, DELETE), JWT, Postman, JMeter |
+| **Databases** | Oracle SQL, SQL Server |
+| **CI/CD & Tracking** | GitLab, Jenkins, Azure DevOps, Jira |
 | **Cloud & Infrastructure** | AWS, Azure, On-Premises, Kubernetes (Lens), Ubuntu Linux CLI |
 | **Accessibility** | NVDA, JAWS, ChromeVox, TalkBack, VoiceOver |
 | **Testing Types** | Functional, Regression, Exploratory, Smoke, Sanity, Mobile, Accessibility, Performance, Creative, Email, Positive/Negative |
-| **Methodologies** | Agile/Scrum, SDLC, Lean Six Sigma, DevOps |
-| **AI for QA** | ChatGPT, DeepSeek, Prompt Engineering |
+| **Methodologies** | Agile (Scrum, Kanban), SDLC, Lean Six Sigma, DevOps, Mutation Testing |
+| **AI for QA** | Claude Code, Cursor, Playwright MCP, ChatGPT, DeepSeek, Prompt Engineering |
 
 ---
 
 ## Professional Experience
+
+### Senior QA Automation Engineer | SDET | AI-Assisted Test Automation — Datacor, Inc.
+*October 2025 – Present · Full-time · Remote, Costa Rica*
+
+*Baytek International (Datacor)*
+
+- Design and maintain an end-to-end test automation framework (WebdriverIO, TypeScript, Mocha, Allure) with ~2,270 automated tests across 240 UI and API spec files, for an enterprise web application (ASP.NET, ExtJS) running on Oracle and SQL Server.
+- Used AI-assisted development (Claude Code, Cursor, Playwright MCP) for test generation, refactoring and framework maintenance. Built 37 reusable AI workflows and review agents that scaffold specs, diagnose flaky tests, and enforce team testing standards.
+- Raised the full-regression pass rate from 82.5% to 90.1% on a 1,805-test release run by root-causing every failure and classifying it as a product defect or a test defect.
+- Led a test-reliability program that removed false positives from ~230 Critical and High priority tests. Each fix was validated with mutation testing, so a passing test reflects real application behavior.
+- Automated functional, regression, integration and API testing (REST, JWT), including database validation with Oracle SQL and SQL Server queries and audit-trail checks on regulated configuration changes.
+- Validated a front-end framework migration (ExtJS 7 to 8) by running regression on the legacy and new platforms in parallel, supporting scheduled customer go-lives.
+- Worked with development, product and operations teams to reproduce, document and track defects in Jira with clear steps, screenshots and data evidence. Retest fixes through automated tests.
+- Integrate QA into CI/CD workflows with GitLab, Jenkins and Azure DevOps. Review test code through merge requests to improve reliability and execution time, including stable parallel execution.
+- Report quality metrics (pass rate, defect classification, test coverage) to support release go/no-go decisions.
+- Work in Agile teams (Scrum, Kanban) and promote continuous improvement across the QA lifecycle. Maintain the team's QA knowledge base and testing standards.
 
 ### Senior QA Engineer — Wind River
 *August 2022 – Present*
